@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T20:29:15.507Z",
+  "generatedAt": "2026-12-19T23:20:12.010Z",
   "type": "static-snapshot",
   "groups": {
     "indices": {
@@ -206,7 +206,7 @@
       ],
       "available": 18,
       "fresh": 18,
-      "updatedAt": "2026-12-19T20:29:15.827Z",
+      "updatedAt": "2026-12-19T23:20:12.391Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -391,7 +391,7 @@
       ],
       "available": 16,
       "fresh": 16,
-      "updatedAt": "2026-12-19T20:29:15.906Z",
+      "updatedAt": "2026-12-19T23:20:12.478Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1027,7 +1027,7 @@
       ],
       "available": 57,
       "fresh": 57,
-      "updatedAt": "2026-12-19T20:29:15.989Z",
+      "updatedAt": "2026-12-19T23:20:12.530Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1168,7 +1168,7 @@
       ],
       "available": 12,
       "fresh": 12,
-      "updatedAt": "2026-12-19T20:29:16.086Z",
+      "updatedAt": "2026-12-19T23:20:12.635Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1247,7 +1247,7 @@
           "price": 442,
           "change": 0.11325028312569874,
           "previous": 441.5,
-          "time": null,
+          "time": 1797721249,
           "currency": "",
           "source": "CNBC"
         },
@@ -1280,7 +1280,7 @@
           "price": 551.75,
           "change": -0.13574660633484115,
           "previous": 552.5,
-          "time": null,
+          "time": 1797721250,
           "currency": "",
           "source": "CNBC"
         },
@@ -1291,7 +1291,7 @@
           "price": 1269.75,
           "change": 0.9942334460131264,
           "previous": 1257.25,
-          "time": null,
+          "time": 1797721221,
           "currency": "",
           "source": "CNBC"
         },
@@ -1302,14 +1302,14 @@
           "price": 17.76,
           "change": 0,
           "previous": 17.76,
-          "time": null,
+          "time": 1797721200,
           "currency": "",
           "source": "CNBC"
         }
       ],
       "available": 12,
       "fresh": 12,
-      "updatedAt": "2026-12-19T20:29:16.133Z",
+      "updatedAt": "2026-12-19T23:20:12.639Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1472,7 +1472,7 @@
       ],
       "available": 14,
       "fresh": 14,
-      "updatedAt": "2026-12-19T20:29:16.175Z",
+      "updatedAt": "2026-12-19T23:20:12.736Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1624,7 +1624,7 @@
       ],
       "available": 13,
       "fresh": 13,
-      "updatedAt": "2026-12-19T20:29:16.487Z",
+      "updatedAt": "2026-12-19T23:20:12.991Z",
       "source": "CNBC",
       "status": "complete"
     }
