@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T23:20:12.010Z",
+  "generatedAt": "2026-12-20T02:04:32.861Z",
   "type": "static-snapshot",
   "groups": {
     "indices": {
@@ -10,22 +10,22 @@
           "name": "S&P 500",
           "symbol": "^GSPC",
           "price": 7301.33,
-          "change": 1.455270544423759,
-          "previous": 7196.6,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
+          "change": 3.327969748817239,
+          "previous": 7066.17,
+          "time": 1797630032,
+          "currency": "USD",
+          "source": "Yahoo Finance"
         },
         {
           "id": "nasdaq",
           "name": "NASDAQ",
           "symbol": "^IXIC",
-          "price": 24888.179,
-          "change": 1.916464562600395,
-          "previous": 24420.175,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
+          "price": 24888.18,
+          "change": 5.51221894559768,
+          "previous": 23587.96,
+          "time": 1797632159,
+          "currency": "USD",
+          "source": "Yahoo Finance"
         },
         {
           "id": "dow",
@@ -205,10 +205,10 @@
         }
       ],
       "available": 18,
-      "fresh": 18,
-      "updatedAt": "2026-12-19T23:20:12.391Z",
-      "source": "CNBC",
-      "status": "complete"
+      "fresh": 2,
+      "updatedAt": "2026-12-20T02:04:33.887Z",
+      "source": "Yahoo Finance",
+      "status": "partial"
     },
     "sectors": {
       "quotes": [
@@ -228,11 +228,11 @@
           "name": "Finanza",
           "symbol": "XLF",
           "price": 54.91,
-          "change": 1.2165898617511495,
-          "previous": 54.25,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
+          "change": 1.1047689191677312,
+          "previous": 54.31,
+          "time": 1797627600,
+          "currency": "USD",
+          "source": "Yahoo Finance"
         },
         {
           "id": "energy",
@@ -390,10 +390,10 @@
         }
       ],
       "available": 16,
-      "fresh": 16,
-      "updatedAt": "2026-12-19T23:20:12.478Z",
-      "source": "CNBC",
-      "status": "complete"
+      "fresh": 1,
+      "updatedAt": "2026-12-20T02:04:38.500Z",
+      "source": "Yahoo Finance",
+      "status": "partial"
     },
     "stocks": {
       "quotes": [
@@ -523,11 +523,11 @@
           "name": "Amazon",
           "symbol": "AMZN",
           "price": 264.38,
-          "change": 1.908029140808698,
-          "previous": 259.43,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
+          "change": 4.750584413011616,
+          "previous": 252.39,
+          "time": 1797627601,
+          "currency": "USD",
+          "source": "Yahoo Finance"
         },
         {
           "id": "tsla",
@@ -1026,10 +1026,10 @@
         }
       ],
       "available": 57,
-      "fresh": 57,
-      "updatedAt": "2026-12-19T23:20:12.530Z",
-      "source": "CNBC",
-      "status": "complete"
+      "fresh": 4,
+      "updatedAt": "2026-12-20T02:04:50.277Z",
+      "source": "CNBC / Yahoo Finance",
+      "status": "partial"
     },
     "forex": {
       "quotes": [
@@ -1168,7 +1168,7 @@
       ],
       "available": 12,
       "fresh": 12,
-      "updatedAt": "2026-12-19T23:20:12.635Z",
+      "updatedAt": "2026-12-20T02:04:50.354Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1181,7 +1181,7 @@
           "price": 3675.1,
           "change": -1.593209446794841,
           "previous": 3734.6,
-          "time": null,
+          "time": 1797723804,
           "currency": "",
           "source": "CNBC"
         },
@@ -1192,7 +1192,7 @@
           "price": 43.105,
           "change": -1.4111888751658253,
           "previous": 43.722,
-          "time": null,
+          "time": 1797723804,
           "currency": "",
           "source": "CNBC"
         },
@@ -1203,7 +1203,7 @@
           "price": 81.6,
           "change": 0.11041589988955991,
           "previous": 81.51,
-          "time": null,
+          "time": 1797723804,
           "currency": "",
           "source": "CNBC"
         },
@@ -1214,7 +1214,7 @@
           "price": 90.48,
           "change": 0.9145661387463866,
           "previous": 89.66,
-          "time": null,
+          "time": 1797723804,
           "currency": "",
           "source": "CNBC"
         },
@@ -1225,7 +1225,7 @@
           "price": 3.571,
           "change": -0.9980593290823458,
           "previous": 3.607,
-          "time": null,
+          "time": 1797723805,
           "currency": "",
           "source": "CNBC"
         },
@@ -1236,7 +1236,7 @@
           "price": 5.4665,
           "change": -0.2645502645502673,
           "previous": 5.481,
-          "time": null,
+          "time": 1797723804,
           "currency": "",
           "source": "CNBC"
         },
@@ -1258,7 +1258,7 @@
           "price": 1321.1,
           "change": 0.13643598878192442,
           "previous": 1319.3,
-          "time": null,
+          "time": 1797723805,
           "currency": "",
           "source": "CNBC"
         },
@@ -1269,7 +1269,7 @@
           "price": 924.5,
           "change": 0.10828370330264736,
           "previous": 923.5,
-          "time": null,
+          "time": 1797723805,
           "currency": "",
           "source": "CNBC"
         },
@@ -1309,7 +1309,7 @@
       ],
       "available": 12,
       "fresh": 12,
-      "updatedAt": "2026-12-19T23:20:12.639Z",
+      "updatedAt": "2026-12-20T02:04:50.368Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1472,7 +1472,7 @@
       ],
       "available": 14,
       "fresh": 14,
-      "updatedAt": "2026-12-19T23:20:12.736Z",
+      "updatedAt": "2026-12-20T02:04:50.377Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1624,7 +1624,7 @@
       ],
       "available": 13,
       "fresh": 13,
-      "updatedAt": "2026-12-19T23:20:12.991Z",
+      "updatedAt": "2026-12-20T02:04:50.414Z",
       "source": "CNBC",
       "status": "complete"
     }
