@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "ticker": "INJC",
-  "generatedAt": "2026-12-24T15:17:06.311Z",
+  "generatedAt": "2026-12-24T20:42:07.366Z",
   "source": "Nasdaq.com public last-sale · timestamped, may be delayed",
   "quote": {
-    "price": 15.8839,
-    "quoteTime": "2026-12-24T15:17:00.000Z",
+    "price": 16.8095,
+    "quoteTime": "2026-12-24T20:41:00.000Z",
     "session": "regular",
     "previous": 15.449999809265137,
-    "change": 2.808415508682792,
+    "change": 8.799354093969573,
     "open": null,
     "high": null,
     "low": null,
@@ -16,9 +16,49 @@
   },
   "points": [
     {
+      "time": "2026-12-24T13:00:00.000Z",
+      "session": "pre",
+      "close": 16.8095,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": null,
+      "chartSample": true
+    },
+    {
+      "time": "2026-12-24T13:04:00.000Z",
+      "session": "pre",
+      "close": 16.8095,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": null,
+      "chartSample": true
+    },
+    {
+      "time": "2026-12-24T13:10:00.000Z",
+      "session": "pre",
+      "close": 16.8095,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": null,
+      "chartSample": true
+    },
+    {
       "time": "2026-12-24T15:17:00.000Z",
       "session": "regular",
       "close": 15.8839,
+      "open": null,
+      "high": null,
+      "low": null,
+      "volume": null,
+      "chartSample": false
+    },
+    {
+      "time": "2026-12-24T20:41:00.000Z",
+      "session": "regular",
+      "close": 16.8095,
       "open": null,
       "high": null,
       "low": null,
