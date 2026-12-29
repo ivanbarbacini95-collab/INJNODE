@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "ticker": "INJC",
-  "generatedAt": "2026-12-28T18:21:36.001Z",
+  "generatedAt": "2026-12-29T16:06:49.389Z",
   "source": "Nasdaq.com public last-sale · timestamped, may be delayed",
   "quote": {
-    "price": 15.79,
-    "quoteTime": "2026-12-28T18:21:00.000Z",
+    "price": 16.005,
+    "quoteTime": "2026-12-29T16:06:00.000Z",
     "session": "regular",
-    "previous": 16.8095,
-    "change": -6.07,
-    "open": 15.800000190734863,
-    "high": 15.8,
-    "low": 15.77,
-    "volume": 1788
+    "previous": 15.629999999999999,
+    "change": 2.4,
+    "open": 16.0049991607666,
+    "high": 16.005,
+    "low": 16.005,
+    "volume": 212
   },
   "points": [
     {
-      "time": "2026-12-28T10:02:00.000Z",
+      "time": "2026-12-29T09:32:00.000Z",
       "session": "pre",
-      "close": 15.8,
+      "close": 16.005,
       "open": null,
       "high": null,
       "low": null,
@@ -26,103 +26,27 @@
       "chartSample": true
     },
     {
-      "time": "2026-12-28T10:20:00.000Z",
-      "session": "pre",
-      "close": 15.8,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": null,
-      "chartSample": true
-    },
-    {
-      "time": "2026-12-28T10:44:00.000Z",
-      "session": "pre",
-      "close": 15.77,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": null,
-      "chartSample": true
-    },
-    {
-      "time": "2026-12-28T10:45:00.000Z",
-      "session": "pre",
-      "close": 15.775,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": null,
-      "chartSample": true
-    },
-    {
-      "time": "2026-12-28T10:46:00.000Z",
-      "session": "pre",
-      "close": 15.79,
-      "open": null,
-      "high": null,
-      "low": null,
-      "volume": null,
-      "chartSample": true
-    },
-    {
-      "time": "2026-12-28T15:02:00.000Z",
+      "time": "2026-12-29T14:32:00.000Z",
       "session": "regular",
-      "open": 15.800000190734863,
-      "high": 15.800000190734863,
-      "low": 15.800000190734863,
-      "close": 15.800000190734863,
+      "open": 16.0049991607666,
+      "high": 16.0049991607666,
+      "low": 16.0049991607666,
+      "close": 16.0049991607666,
       "volume": 0
     },
     {
-      "time": "2026-12-28T15:20:00.000Z",
+      "time": "2026-12-29T14:32:32.000Z",
       "session": "regular",
-      "open": 15.800000190734863,
-      "high": 15.800000190734863,
-      "low": 15.800000190734863,
-      "close": 15.800000190734863,
-      "volume": 250
-    },
-    {
-      "time": "2026-12-28T15:44:00.000Z",
-      "session": "regular",
-      "open": 15.788999557495117,
-      "high": 15.788999557495117,
-      "low": 15.770000457763672,
-      "close": 15.770000457763672,
-      "volume": 204
-    },
-    {
-      "time": "2026-12-28T15:45:00.000Z",
-      "session": "regular",
-      "open": 15.774999618530273,
-      "high": 15.774999618530273,
-      "low": 15.774999618530273,
-      "close": 15.774999618530273,
-      "volume": 164
-    },
-    {
-      "time": "2026-12-28T15:46:00.000Z",
-      "session": "regular",
-      "open": 15.789999961853027,
-      "high": 15.789999961853027,
-      "low": 15.789999961853027,
-      "close": 15.789999961853027,
-      "volume": 726
-    },
-    {
-      "time": "2026-12-28T15:46:47.000Z",
-      "session": "regular",
-      "open": 15.789999961853027,
-      "high": 15.789999961853027,
-      "low": 15.789999961853027,
-      "close": 15.789999961853027,
+      "open": 16.0049991607666,
+      "high": 16.0049991607666,
+      "low": 16.0049991607666,
+      "close": 16.0049991607666,
       "volume": 0
     },
     {
-      "time": "2026-12-28T18:21:00.000Z",
+      "time": "2026-12-29T16:06:00.000Z",
       "session": "regular",
-      "close": 15.79,
+      "close": 16.005,
       "open": null,
       "high": null,
       "low": null,
