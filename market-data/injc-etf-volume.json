@@ -7,7 +7,7 @@
   "unit": "ETF shares",
   "note": "Reported daily INJC ETF shares traded and same-session reported close used only for indicative valuation. Not fund flows. Latest session may be partial.",
   "source": "Yahoo Finance · daily quote bars · potentially delayed",
-  "generatedAt": "2026-12-31T19:20:55.646Z",
+  "generatedAt": "2027-01-01T00:51:25.850Z",
   "sessions": [
     {
       "date": "2026-11-05",
@@ -198,6 +198,11 @@
       "date": "2026-12-30",
       "volume": 100,
       "close": 15.8100004196167
+    },
+    {
+      "date": "2026-12-31",
+      "volume": 183,
+      "close": 15.930800437927246
     }
   ]
 }
